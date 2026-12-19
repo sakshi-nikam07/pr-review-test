@@ -13,3 +13,4 @@ def get_user(username):
     connection.close()
 
     return result
+    # Trigger workflow with updated Python 3.13 configuration
